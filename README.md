@@ -121,6 +121,9 @@
 <div align="center">
     <img src="https://ghchart.rshah.org/40c463/ixenbrandonestiben-lang" alt="Contribuciones" width="98%" />
   />
+
+  <img src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&theme=tokyo-night&hide_border=true" alt="Racha" />
+<img src="https://github-readme-stats.vercel.app/api?username=ixenbrandonestiben-lang&show_icons=true&theme=tokyo-night&hide_border=true" alt="Stats" />
 </div>
 ----
 
