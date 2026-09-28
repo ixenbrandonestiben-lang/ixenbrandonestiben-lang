@@ -119,10 +119,7 @@
 ---
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ixenbrandonestiben-lang&theme=tokyo-night&hide_border=true&area=true"
-    alt="Gráfico de actividad de GitHub"
-    width="98%"
+    <img src="https://ghchart.rshah.org/40c463/ixenbrandonestiben-lang" alt="Contribuciones" width="98%" />
   />
 </div>
 ----
