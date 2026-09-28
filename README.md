@@ -127,7 +127,7 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/brandon-estiben-ix%C3%A9n-86ba2b388/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="" />
   </a>
   <a href="mailto:ixenbrandonestiben@gmail.com">
     <img src="https://img.shields.io/badge/Correo-Contacto-22c55e?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
