@@ -9,5 +9,13 @@
   </defs>
   <rect x="1" y="1" width="258" height="208" rx="12" fill="url(#libreria-card-bg)" stroke="#1e293b"/>
   <path d="M13 2h234" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="20" y="23" width="153" height="20" rx="4" fill="#f59e0b" fill-opacity=".12"/>
+  <text x="96.5" y="37" fill="#f59e0b" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".4" text-anchor="middle">E-COMMERCE FULL STACK</text>
+  <circle cx="235" cy="33" r="4" fill="#f59e0b"/>
   <text x="20" y="79" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Librería Estudio</text>
+  <text x="20" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <tspan x="20" dy="0">Tienda con cotizador escolar,</tspan>
+    <tspan x="20" dy="18">carrito y reserva de stock.</tspan>
+    <tspan x="20" dy="18">API Express + MySQL.</tspan>
+  </text>
 </svg>
