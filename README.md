@@ -122,6 +122,19 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
 
 
 
+<!-- 7. ACTIVIDAD EN GITHUB -->
+### 📊 Actividad en GitHub
+
+<div align="center">
+  <img
+    height="170"
+    src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&amp;theme=tokyonight&amp;hide_border=true"
+    alt="Racha de actividad en GitHub"
+  />
+</div>
+
+<br />
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GitHub+Portfolio&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
 </div>
