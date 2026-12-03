@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="310" viewBox="0 0 820 310" role="img" aria-labelledby="title description">
-  <title id="title">Brandon Estiben Ixén</title>
-  <desc id="description">Presentación de desarrollador web junior con estética de terminal HUD.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-labelledby="title description">
+  <title id="title">Brandon Estiben Ixén - Full Stack Web Developer Junior</title>
+  <desc id="description">Presentación de Brandon Estiben Ixén y sus tecnologías principales.</desc>
   <defs>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0V20" fill="none" stroke="#00f5d4" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-    <filter id="glow" x="-.2" y="-.4" width="1.4" height="1.8">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <linearGradient id="header-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131c31"/>
+      <stop offset="1" stop-color="#0b0f19"/>
+    </linearGradient>
+    <linearGradient id="name-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5d4"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
   </defs>
-  <rect x="4" y="4" width="812" height="302" rx="3" fill="#05080f" stroke="#0e3a42" stroke-width="2"/>
-  <rect x="5" y="5" width="810" height="300" fill="url(#grid)"/>
-  <path d="M5 30H815" stroke="#0e3a42"/>
-  <path d="M5 5h24M5 5v24M815 5h-24M815 5v24M5 305h24M5 305v-24M815 305h-24M815 305v-24" fill="none" stroke="#00f5d4" stroke-width="2"/>
-  <text x="28" y="23" fill="#00f5d4" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.4">SYS://TALLER-CODE // NODE:ESTIBEN</text>
-  <circle cx="605" cy="18" r="4" fill="#22c55e"/>
-  <text x="617" y="22" fill="#64748b" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing=".7">ONLINE · ALL SYSTEMS NOMINAL</text>
-  <text x="30" y="70" fill="#64748b" font-family="Consolas, 'Courier New', monospace" font-size="13"><tspan fill="#00f5d4">$</tspan> whoami</text>
-  <text x="29" y="128" fill="#00f5d4" fill-opacity=".55" filter="url(#glow)" font-family="Consolas, 'Courier New', monospace" font-size="39" font-weight="700" letter-spacing="1.2">BRANDON ESTIBEN IXÉN</text>
-  <text x="30" y="128" fill="#e2e8f0" font-family="Consolas, 'Courier New', monospace" font-size="39" font-weight="700" letter-spacing="1.2">BRANDON ESTIBEN IXÉN</text>
-  <text x="30" y="169" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="13"><tspan fill="#00f5d4">&gt;&gt;</tspan> Desarrollador web Full Stack Junior · HTML5, CSS3, JavaScript y MySQL</text>
-  <text x="30" y="196" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="13"><tspan fill="#00f5d4">&gt;&gt;</tspan> De la mecánica automotriz a la arquitectura de software</text>
-  <text x="30" y="223" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="13"><tspan fill="#00f5d4">&gt;&gt;</tspan> Diagnóstico preciso, código limpio y acabado profesional</text>
-  <text x="30" y="270" fill="#00f5d4" font-family="Consolas, 'Courier New', monospace" font-size="14">$</text>
-  <rect x="48" y="255" width="10" height="18" fill="#38bdf8"/>
+  <rect x="2" y="2" width="796" height="216" rx="16" fill="url(#header-bg)" stroke="#1e293b" stroke-width="2"/>
+  <path d="M20 3h760" stroke="#00f5d4" stroke-width="4"/>
+  <circle cx="42" cy="36" r="5" fill="#00f5d4"/>
+  <text x="58" y="40" fill="#00f5d4" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">FULL STACK WEB DEVELOPER JUNIOR</text>
+  <text x="40" y="96" fill="url(#name-fill)" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="900">Brandon Estiben Ixén</text>
+  <text x="40" y="124" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Precisión de taller mecánico aplicada al desarrollo de software y arquitectura web</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="40" y="158" width="118" height="30" rx="6" fill="#0f172a" stroke="#00f5d4"/>
+    <text x="99" y="178" fill="#00f5d4" text-anchor="middle">HTML5 &amp; CSS3</text>
+    <rect x="170" y="158" width="104" height="30" rx="6" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="222" y="178" fill="#38bdf8" text-anchor="middle">JavaScript</text>
+    <rect x="286" y="158" width="82" height="30" rx="6" fill="#0f172a" stroke="#f59e0b"/>
+    <text x="327" y="178" fill="#f59e0b" text-anchor="middle">MySQL</text>
+    <rect x="380" y="158" width="112" height="30" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="436" y="178" fill="#e2e8f0" text-anchor="middle">Git &amp; GitHub</text>
+  </g>
 </svg>
