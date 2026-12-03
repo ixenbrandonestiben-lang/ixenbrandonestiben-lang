@@ -5,6 +5,19 @@
 
 <br />
 
+<!-- 2. BOTONES DE CONTACTO Y PORTAFOLIO -->
+<div align="center" style=" border-radius=20px">
+  <a href="https://carlosmendez.dev">
+    <img src="https://img.shields.io/badge/Portafolio-Disponible-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+  </a>
+  <a href="https://github.com/carlos-mendez-dev?tab=repositories">
+    <img src="https://img.shields.io/badge/Proyectos-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=carlos-mendez-dev&style=for-the-badge&color=0891b2&label=VISITAS" alt="Profile views" />
+</div>
+
+<br />
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GitHub+Portfolio&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
 </div>
