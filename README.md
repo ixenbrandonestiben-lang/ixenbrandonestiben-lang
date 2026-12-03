@@ -136,12 +136,42 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
 <br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GitHub+Portfolio&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
+  <img
+    src="https://ghchart.rshah.org/40c463/ixenbrandonestiben-lang"
+    alt="Contribuciones de GitHub"
+    width="98%"
+  />
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Tecnico+de+desarrollo+de+software&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
 </div>
 
 <br />
 
-<div align="center">
+<div align="center" style=" border-radius=20px">
   <a href="https://carlosmendez.dev">
     <img src="https://img.shields.io/badge/Portafolio-Disponible-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
   </a>
@@ -275,6 +305,8 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
 </div>
 
 ---
-**portafolio:** https://ixenbrandonestiben-lang.github.io/portfolio-shen/
-**Perfil actualizado:** Julio 2026
+**portafolio:** 
 
+<div>https://ixenbrandonestiben-lang.github.io/portfolio-shen/
+**Perfil actualizado:** Julio 2026
+ -->
