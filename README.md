@@ -108,17 +108,20 @@
 
 <p align="center">Haz clic en una tarjeta para abrir el repositorio:</p>
 
-<div align="center">
-  <a href="https://github.com">
-    <img src="./assets/proyecto-api.svg" width="32%" alt="Generador de Usuarios API" />
-  </a>
-  <a href="https://github.com">
-    <img src="./assets/proyecto-arepas.svg" width="32%" alt="Arepas Tech" />
-  </a>
-  <a href="https://github.com">
-    <img src="./assets/proyecto-parking.svg" width="32%" alt="Campus Parking" />
-  </a>
-</div>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag">
+        <img src="./assets/proyecto-sibila.svg" width="96%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend">
+        <img src="./assets/proyecto-libreria.svg" width="96%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
