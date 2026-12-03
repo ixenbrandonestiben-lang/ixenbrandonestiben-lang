@@ -101,13 +101,13 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator">
-        <img src="./assets/proyecto-neurona.svg" width="96%" />
+      <a href="https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-neurona.svg" width="96%" alt="Simulador interactivo de una neurona artificial" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/iron-core">
-        <img src="./assets/proyecto-iron-core.svg" width="96%" />
+      <a href="https://github.com/ixenbrandonestiben-lang/iron-core" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-iron-core.svg" width="96%" alt="Iron Core: aplicación de gestión de gimnasio con Node.js y MySQL" />
       </a>
     </td>
   </tr>
@@ -115,8 +115,8 @@
 
 <p align="center">
   <strong>Demos:</strong>
-  <a href="https://sibila-frontend-production-befe5b45.up.railway.app">Sibila Desk</a> ·
-  <a href="https://ixenbrandonestiben-lang.github.io/libreria-estudio-frontend/">Librería Estudio</a>
+  <a href="https://sibila-frontend-production-befe5b45.up.railway.app" target="_blank" rel="noopener noreferrer">Sibila Desk</a> ·
+  <a href="https://ixenbrandonestiben-lang.github.io/libreria-estudio-frontend/" target="_blank" rel="noopener noreferrer">Librería Estudio</a>
 </p>
 
 <br />
@@ -129,13 +129,13 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag">
-        <img src="./assets/proyecto-sibila.svg" width="96%" />
+      <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-sibila.svg" width="96%" alt="Sibila Desk: asistente de soporte IT con n8n, Qdrant y Gemini" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend">
-        <img src="./assets/proyecto-libreria.svg" width="96%" />
+      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-libreria.svg" width="96%" alt="Librería Estudio: tienda en línea con frontend y backend" />
       </a>
     </td>
   </tr>
