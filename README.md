@@ -23,9 +23,9 @@
 
 ### ⚙️ De las manos de taller al código limpio
 
-Hola, soy **Brandon Estiben Ixén**, desarrollador **Full Stack Web Junior** con enfoque en orden, documentación y resolución de problemas reales.
+<p align="justify">Hola, soy <strong>Brandon Estiben Ixén</strong>, desarrollador <strong>Full Stack Web Junior</strong> con enfoque en orden, documentación y resolución de problemas reales.</p>
 
-Vengo de la **mecánica automotriz y de motos, del enderezado y la pintura**, y aplico esa misma disciplina en cada aplicación web que construyo: diagnóstico preciso de fallas antes de tocar el código, arquitectura limpia y un acabado visual impecable.
+<p align="justify">Vengo de la <strong>mecánica automotriz y de motos, del enderezado y la pintura</strong>, y aplico esa misma disciplina en cada aplicación web que construyo: diagnóstico preciso de fallas antes de tocar el código, arquitectura limpia y un acabado visual impecable.</p>
 
 <br clear="right" />
 
@@ -48,26 +48,26 @@ Vengo de la **mecánica automotriz y de motos, del enderezado y la pintura**, y 
 <!-- 5. STACK TECNOLÓGICO -->
 ### 🛠️ Stack y Herramientas
 
-Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
+<p align="justify">Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:</p>
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" /></summary>
-        <p>Uso HTML5 para estructurar el contenido de mis páginas con encabezados, secciones, formularios y enlaces semánticos.</p>
+        <p align="justify">Uso HTML5 para estructurar el contenido de mis páginas con encabezados, secciones, formularios y enlaces semánticos.</p>
       </details>
     </td>
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" /></summary>
-        <p>Uso CSS3 para definir colores, tipografías y diseños adaptables a distintos tamaños de pantalla.</p>
+        <p align="justify">Uso CSS3 para definir colores, tipografías y diseños adaptables a distintos tamaños de pantalla.</p>
       </details>
     </td>
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /></summary>
-        <p>Uso JavaScript para agregar interactividad, validar formularios, actualizar contenido y consumir APIs.</p>
+        <p align="justify">Uso JavaScript para agregar interactividad, validar formularios, actualizar contenido y consumir APIs.</p>
       </details>
     </td>
   </tr>
@@ -75,19 +75,19 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /></summary>
-        <p>Uso MySQL para guardar y organizar información, y consultarla o actualizarla desde una aplicación.</p>
+        <p align="justify">Uso MySQL para guardar y organizar información, y consultarla o actualizarla desde una aplicación.</p>
       </details>
     </td>
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /></summary>
-        <p>Uso Git para registrar cambios, crear ramas de trabajo y recuperar versiones anteriores del código.</p>
+        <p align="justify">Uso Git para registrar cambios, crear ramas de trabajo y recuperar versiones anteriores del código.</p>
       </details>
     </td>
     <td align="center" width="33%">
       <details>
         <summary><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></summary>
-        <p>Uso GitHub para alojar mis repositorios, compartir proyectos y colaborar en el desarrollo.</p>
+        <p align="justify">Uso GitHub para alojar mis repositorios, compartir proyectos y colaborar en el desarrollo.</p>
       </details>
     </td>
   </tr>
@@ -95,7 +95,7 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
     <td align="center" colspan="3">
       <details>
         <summary><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code" /></summary>
-        <p>Uso Visual Studio Code para escribir y organizar código, revisar archivos y ejecutar herramientas desde el editor.</p>
+        <p align="justify">Uso Visual Studio Code para escribir y organizar código, revisar archivos y ejecutar herramientas desde el editor.</p>
       </details>
     </td>
   </tr>
