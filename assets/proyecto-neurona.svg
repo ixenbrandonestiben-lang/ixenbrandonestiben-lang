@@ -9,5 +9,13 @@
   </defs>
   <rect x="1" y="1" width="258" height="208" rx="12" fill="url(#neurona-card-bg)" stroke="#1e293b"/>
   <path d="M13 2h234" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="20" y="23" width="151" height="20" rx="4" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="95.5" y="37" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".35" text-anchor="middle">SIMULADOR INTERACTIVO</text>
+  <circle cx="235" cy="33" r="4" fill="#a78bfa"/>
   <text x="20" y="79" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Neurona Artificial</text>
+  <text x="20" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <tspan x="20" dy="0">Ajusta entrada, peso y sesgo.</tspan>
+    <tspan x="20" dy="18">Compara ReLU y Sigmoide.</tspan>
+    <tspan x="20" dy="18">Guía visual paso a paso.</tspan>
+  </text>
 </svg>
