@@ -103,6 +103,25 @@ Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
 
 <br />
 
+<!-- 6. PROYECTOS DESTACADOS (TARJETAS SVG CLICABLES) -->
+### 🚀 Proyectos Destacados (Clic para abrir repositorio)
+
+<div align="center">
+  <a href="https://github.com">
+    <img src="./assets/proyecto-api.svg" width="32%" alt="Generador de Usuarios API" />
+  </a>
+  <a href="https://github.com">
+    <img src="./assets/proyecto-arepas.svg" width="32%" alt="Arepas Tech" />
+  </a>
+  <a href="https://github.com">
+    <img src="./assets/proyecto-parking.svg" width="32%" alt="Campus Parking" />
+  </a>
+</div>
+
+<br />
+
+
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GitHub+Portfolio&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
 </div>
