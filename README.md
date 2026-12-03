@@ -99,6 +99,18 @@
       </details>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator">
+        <img src="./assets/proyecto-neurona.svg" width="96%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/iron-core">
+        <img src="./assets/proyecto-iron-core.svg" width="96%" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br />
