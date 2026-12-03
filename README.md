@@ -29,6 +29,13 @@ Vengo de la **mecánica automotriz y de motos, del enderezado y la pintura**, y 
 
 <br clear="right" />
 
+<!-- SEPARADOR SVG -->
+<div align="center">
+  <img src="./assets/divisor.svg" width="100%" alt="Separador animado" />
+</div>
+
+<br />
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Estiben+Ixen&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GitHub+Portfolio&descAlignY=58&descSize=18" alt="Estiben Ixén, desarrollador fullstack junior" width="100%" />
 </div>
