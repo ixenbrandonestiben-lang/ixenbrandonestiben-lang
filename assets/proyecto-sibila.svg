@@ -18,4 +18,7 @@
     <tspan x="20" dy="18">búsqueda vectorial en Qdrant</tspan>
     <tspan x="20" dy="18">y modelos Gemini.</tspan>
   </text>
+  <path d="M20 171h220" stroke="#1e293b"/>
+  <text x="20" y="193" fill="#00f5d4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">N8N • QDRANT • GEMINI</text>
+  <text x="240" y="193" fill="#00f5d4" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver código →</text>
 </svg>
