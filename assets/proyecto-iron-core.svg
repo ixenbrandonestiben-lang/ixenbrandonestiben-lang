@@ -9,5 +9,13 @@
   </defs>
   <rect x="1" y="1" width="258" height="208" rx="12" fill="url(#iron-core-card-bg)" stroke="#1e293b"/>
   <path d="M13 2h234" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="20" y="23" width="145" height="20" rx="4" fill="#38bdf8" fill-opacity=".12"/>
+  <text x="92.5" y="37" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".4" text-anchor="middle">GESTIÓN DE GIMNASIO</text>
+  <circle cx="235" cy="33" r="4" fill="#38bdf8"/>
   <text x="20" y="79" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Iron Core</text>
+  <text x="20" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <tspan x="20" dy="0">Administra clientes, rutinas,</tspan>
+    <tspan x="20" dy="18">contratos y seguimiento físico.</tspan>
+    <tspan x="20" dy="18">Finanzas con transacciones SQL.</tspan>
+  </text>
 </svg>
