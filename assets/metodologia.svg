@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="175" viewBox="0 0 800 175" role="img" aria-labelledby="title description">
+  <title id="title">Metodología de taller aplicada al software</title>
+  <desc id="description">Diagnóstico, precisión y acabado.</desc>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="10" y="8" width="250" height="158" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="28" y="42" fill="#00f5d4" font-size="15" font-weight="700">01. Diagnóstico</text>
+    <text x="28" y="70" fill="#94a3b8" font-size="13">
+      <tspan x="28" dy="0">Analizo la raíz de cada falla</tspan>
+      <tspan x="28" dy="19">antes de escribir código,</tspan>
+      <tspan x="28" dy="19">igual que en un motor.</tspan>
+    </text>
+    <rect x="28" y="142" width="214" height="4" rx="2" fill="#1e293b"/>
+    <rect x="28" y="142" width="214" height="4" rx="2" fill="#00f5d4"/>
+
+    <rect x="275" y="8" width="250" height="158" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="293" y="42" fill="#00f5d4" font-size="15" font-weight="700">02. Precisión</text>
+    <text x="293" y="70" fill="#94a3b8" font-size="13">
+      <tspan x="293" dy="0">Estructura limpia, consultas</tspan>
+      <tspan x="293" dy="19">SQL optimizadas y lógica clara</tspan>
+      <tspan x="293" dy="19">en JavaScript.</tspan>
+    </text>
+    <rect x="293" y="142" width="214" height="4" rx="2" fill="#1e293b"/>
+    <rect x="293" y="142" width="214" height="4" rx="2" fill="#38bdf8"/>
+
+    <rect x="540" y="8" width="250" height="158" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="558" y="42" fill="#00f5d4" font-size="15" font-weight="700">03. Acabado</text>
+    <text x="558" y="70" fill="#94a3b8" font-size="13">
+      <tspan x="558" dy="0">Interfaces responsivas,</tspan>
+      <tspan x="558" dy="19">ordenadas y documentadas</tspan>
+      <tspan x="558" dy="19">al detalle.</tspan>
+    </text>
+    <rect x="558" y="142" width="214" height="4" rx="2" fill="#1e293b"/>
+    <rect x="558" y="142" width="214" height="4" rx="2" fill="#f59e0b"/>
+  </g>
+</svg>
