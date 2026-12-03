@@ -113,6 +113,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <strong>Demos:</strong>
+  <a href="https://sibila-frontend-production-befe5b45.up.railway.app">Sibila Desk</a> ·
+  <a href="https://ixenbrandonestiben-lang.github.io/libreria-estudio-frontend/">Librería Estudio</a>
+</p>
+
 <br />
 
 <!-- 6. PROYECTOS DESTACADOS (TARJETAS SVG CLICABLES) -->
