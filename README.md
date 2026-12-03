@@ -104,7 +104,9 @@
 <br />
 
 <!-- 6. PROYECTOS DESTACADOS (TARJETAS SVG CLICABLES) -->
-### 🚀 Proyectos Destacados (Clic para abrir repositorio)
+### 🚀 Proyectos Destacados
+
+<p align="center">Haz clic en una tarjeta para abrir el repositorio:</p>
 
 <div align="center">
   <a href="https://github.com">
