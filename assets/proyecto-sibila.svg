@@ -9,5 +9,13 @@
   </defs>
   <rect x="1" y="1" width="258" height="208" rx="12" fill="url(#sibila-card-bg)" stroke="#1e293b"/>
   <path d="M13 2h234" stroke="#00f5d4" stroke-width="3"/>
+  <rect x="20" y="23" width="102" height="20" rx="4" fill="#00f5d4" fill-opacity=".12"/>
+  <text x="71" y="37" fill="#00f5d4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".6" text-anchor="middle">ASISTENTE RAG</text>
+  <circle cx="235" cy="33" r="4" fill="#00f5d4"/>
   <text x="20" y="79" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Sibila Desk</text>
+  <text x="20" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <tspan x="20" dy="0">Soporte IT con flujos n8n,</tspan>
+    <tspan x="20" dy="18">búsqueda vectorial en Qdrant</tspan>
+    <tspan x="20" dy="18">y modelos Gemini.</tspan>
+  </text>
 </svg>
