@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
+  <title>Biblioteca Villa API: gestión bibliotecaria</title>
+  <desc>API REST modular por capas para administrar operaciones bibliotecarias con Node.js y MySQL.</desc>
+  <defs>
+    <linearGradient id="biblioteca-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12332d"/>
+      <stop offset="1" stop-color="#0b1118"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="518" height="228" rx="14" fill="url(#biblioteca-bg)" stroke="#23443b"/>
+  <path d="M15 2h490" stroke="#34d399" stroke-width="3"/>
+  <rect x="24" y="24" width="178" height="24" rx="12" fill="#34d399" fill-opacity=".12"/>
+  <text x="113" y="40" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".8" text-anchor="middle">GESTIÓN • BIBLIOTECA</text>
+  <circle cx="488" cy="36" r="5" fill="#34d399"/>
+  <text x="24" y="91" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">Biblioteca Villa API</text>
+  <text x="24" y="124" fill="#a9c1b6" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <tspan x="24" dy="0">API REST por capas para gestión bibliotecaria.</tspan>
+    <tspan x="24" dy="21">Autenticación y datos persistidos en MySQL.</tspan>
+  </text>
+  <path d="M24 187h472" stroke="#23443b"/>
+  <text x="24" y="212" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">NODE.JS • EXPRESS • MYSQL • JWT</text>
+  <text x="496" y="212" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
+</svg>
