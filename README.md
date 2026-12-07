@@ -157,6 +157,13 @@
   </tr>
 </table>
 
+### 🌟 Más proyectos destacados
+
+<p align="center">Una selección de proyectos propios con alcance funcional, documentación y estructura para explorar.</p>
+
+<table align="center" width="100%">
+</table>
+
 <br />
 
 
