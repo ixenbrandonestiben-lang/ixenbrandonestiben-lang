@@ -192,7 +192,11 @@
         <img src="./assets/proyecto-karenflix.svg" width="96%" alt="KarenFlix: aplicación web para explorar películas, reseñas y favoritos" />
       </a>
     </td>
-    <td align="center" width="50%">&nbsp;</td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/acme_school" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-acme-school.svg" width="96%" alt="ACME School: sistema académico modular de línea de comandos con Node.js y MySQL" />
+      </a>
+    </td>
   </tr>
 </table>
 
