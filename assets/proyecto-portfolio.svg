@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
+  <title>Portfolio Shen: portafolio web interactivo</title>
+  <desc>Portafolio modular que combina la estética de la mecánica automotriz con experiencias interactivas.</desc>
+  <defs>
+    <linearGradient id="portfolio-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#251b3b"/>
+      <stop offset="1" stop-color="#0e101b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="518" height="228" rx="14" fill="url(#portfolio-bg)" stroke="#352a4c"/>
+  <path d="M15 2h490" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="24" y="24" width="145" height="24" rx="12" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="96.5" y="40" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".8" text-anchor="middle">WEB • PORTAFOLIO</text>
+  <circle cx="488" cy="36" r="5" fill="#a78bfa"/>
+  <text x="24" y="91" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Portafolio Shen</text>
+  <text x="24" y="124" fill="#b9adc9" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <tspan x="24" dy="0">Portafolio web modular, visual e interactivo.</tspan>
+    <tspan x="24" dy="21">Une la mecánica automotriz y el software.</tspan>
+  </text>
+  <path d="M24 187h472" stroke="#352a4c"/>
+  <text x="24" y="212" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">HTML • CSS • JAVASCRIPT • GSAP</text>
+  <text x="496" y="212" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
+</svg>
