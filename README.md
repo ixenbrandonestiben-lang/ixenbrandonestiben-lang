@@ -162,6 +162,14 @@
 <p align="center">Una selección de proyectos propios con alcance funcional, documentación y estructura para explorar.</p>
 
 <table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/orbi" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-orbi.svg" width="96%" alt="Orbi: aplicación Electron con tareas y recordatorios flotantes" />
+      </a>
+    </td>
+    <td align="center" width="50%">&nbsp;</td>
+  </tr>
 </table>
 
 <br />
