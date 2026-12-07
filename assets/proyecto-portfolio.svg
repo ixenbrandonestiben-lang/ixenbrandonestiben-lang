@@ -17,6 +17,7 @@
     <tspan x="24" dy="0">Portafolio web modular, visual e interactivo.</tspan>
     <tspan x="24" dy="21">Une la mecánica automotriz y el software.</tspan>
   </text>
+  <text x="24" y="173" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11">GSAP • IDE visual • cubo 3D • flipbook</text>
   <path d="M24 187h472" stroke="#352a4c"/>
   <text x="24" y="212" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">HTML • CSS • JAVASCRIPT • GSAP</text>
   <text x="496" y="212" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
