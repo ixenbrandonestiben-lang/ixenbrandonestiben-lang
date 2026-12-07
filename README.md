@@ -174,6 +174,14 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/portfolio-shen" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-portfolio.svg" width="96%" alt="Portfolio Shen: portafolio web interactivo y modular" />
+      </a>
+    </td>
+    <td align="center" width="50%">&nbsp;</td>
+  </tr>
 </table>
 
 <br />
