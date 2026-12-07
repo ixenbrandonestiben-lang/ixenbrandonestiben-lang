@@ -17,6 +17,7 @@
     <tspan x="24" dy="0">Aplicación web para explorar películas.</tspan>
     <tspan x="24" dy="21">Consulta reseñas y guarda tus favoritos.</tspan>
   </text>
+  <text x="24" y="173" fill="#f9a8d4" font-family="Segoe UI, Arial, sans-serif" font-size="11">Gestión de cuenta • catálogo • panel de administración</text>
   <path d="M24 187h472" stroke="#48253a"/>
   <text x="24" y="212" fill="#fbcfe8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">HTML • CSS • JAVASCRIPT • ES MODULES</text>
   <text x="496" y="212" fill="#fbcfe8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
