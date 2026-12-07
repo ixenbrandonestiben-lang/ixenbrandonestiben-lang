@@ -17,6 +17,7 @@
     <tspan x="24" dy="0">Gestión académica desde la terminal.</tspan>
     <tspan x="24" dy="21">Sistema modular con Node.js y MySQL.</tspan>
   </text>
+  <text x="24" y="173" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11">Estudiantes • profesores • horarios • calificaciones</text>
   <path d="M24 187h472" stroke="#273c54"/>
   <text x="24" y="212" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">NODE.JS • MYSQL • CLI</text>
   <text x="496" y="212" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
