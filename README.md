@@ -186,6 +186,14 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/karenflix-frontend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-karenflix.svg" width="96%" alt="KarenFlix: aplicación web para explorar películas, reseñas y favoritos" />
+      </a>
+    </td>
+    <td align="center" width="50%">&nbsp;</td>
+  </tr>
 </table>
 
 <br />
