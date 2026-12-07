@@ -17,6 +17,7 @@
     <tspan x="24" dy="0">API REST por capas para gestión bibliotecaria.</tspan>
     <tspan x="24" dy="21">Autenticación y datos persistidos en MySQL.</tspan>
   </text>
+  <text x="24" y="173" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11">JWT • pruebas automatizadas • límites de solicitudes</text>
   <path d="M24 187h472" stroke="#23443b"/>
   <text x="24" y="212" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">NODE.JS • EXPRESS • MYSQL • JWT</text>
   <text x="496" y="212" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
