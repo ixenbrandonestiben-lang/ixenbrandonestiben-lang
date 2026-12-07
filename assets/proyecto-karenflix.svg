@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
+  <title>KarenFlix: aplicación web para explorar películas</title>
+  <desc>Frontend modular para explorar películas, leer reseñas, guardar favoritos y administrar el catálogo.</desc>
+  <defs>
+    <linearGradient id="karenflix-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#351a2c"/>
+      <stop offset="1" stop-color="#101018"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="518" height="228" rx="14" fill="url(#karenflix-bg)" stroke="#48253a"/>
+  <path d="M15 2h490" stroke="#f472b6" stroke-width="3"/>
+  <rect x="24" y="24" width="210" height="24" rx="12" fill="#f472b6" fill-opacity=".12"/>
+  <text x="129" y="40" fill="#f9a8d4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing=".8" text-anchor="middle">ENTRETENIMIENTO • FRONTEND</text>
+  <circle cx="488" cy="36" r="5" fill="#f472b6"/>
+  <text x="24" y="91" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">KarenFlix</text>
+  <text x="24" y="124" fill="#c6aebe" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <tspan x="24" dy="0">Aplicación web para explorar películas.</tspan>
+    <tspan x="24" dy="21">Consulta reseñas y guarda tus favoritos.</tspan>
+  </text>
+  <path d="M24 187h472" stroke="#48253a"/>
+  <text x="24" y="212" fill="#fbcfe8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">HTML • CSS • JAVASCRIPT • ES MODULES</text>
+  <text x="496" y="212" fill="#fbcfe8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
+</svg>
