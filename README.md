@@ -102,6 +102,12 @@
         <p align="justify">Uso Insomnia para probar y validar APIs mediante solicitudes HTTP.</p>
       </details>
     </td>
+    <td align="center" width="33%">
+      <details>
+        <summary><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" /></summary>
+        <p align="justify">Uso n8n para crear automatizaciones y conectar aplicaciones mediante flujos de trabajo.</p>
+      </details>
+    </td>
   </tr>
   <tr>
     <td align="center" width="50%">
