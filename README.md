@@ -120,13 +120,13 @@
 <!-- 6. PROYECTOS DESTACADOS -->
 ### 🚀 Proyectos Destacados
 
-<p align="center">Haz clic en una tarjeta para abrir el repositorio:</p>
+<p align="center">Ordenados de mayor a menor completitud según documentación, pruebas, funcionalidad y demos disponibles. La valoración es orientativa y se basa en lo publicado en cada repositorio.</p>
 
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/proyecto-sibila.svg" width="96%" alt="Sibila Desk: asistente de soporte IT con n8n, Qdrant y Gemini" />
+      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-libreria-api.svg" width="96%" alt="Librería Estudio Backend: API REST para e-commerce con inventario transaccional" />
       </a>
     </td>
     <td align="center" width="50%">
@@ -137,13 +137,25 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-biblioteca-api.svg" width="96%" alt="Biblioteca Villa API: API REST modular con Express, MySQL y JWT" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-sibila.svg" width="96%" alt="Sibila Desk: asistente de soporte IT con n8n, Qdrant y Gemini" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/orbi" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-orbi.svg" width="96%" alt="Orbi: aplicación Electron con tareas y recordatorios flotantes" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/proyecto-libreria-api.svg" width="96%" alt="Librería Estudio Backend: API REST para e-commerce con inventario transaccional" />
+      <a href="https://github.com/ixenbrandonestiben-lang/karenflix-frontend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-karenflix.svg" width="96%" alt="KarenFlix: aplicación web para explorar películas, reseñas y favoritos" />
       </a>
     </td>
   </tr>
@@ -151,18 +163,6 @@
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/portfolio-shen" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-portfolio.svg" width="96%" alt="Portfolio Shen: portafolio web interactivo y modular" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/proyecto-biblioteca-api.svg" width="96%" alt="Biblioteca Villa API: API REST modular con Express, MySQL y JWT" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/ixenbrandonestiben-lang/karenflix-frontend" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/proyecto-karenflix.svg" width="96%" alt="KarenFlix: aplicación web para explorar películas, reseñas y favoritos" />
       </a>
     </td>
     <td align="center" width="50%">
