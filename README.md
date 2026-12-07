@@ -18,16 +18,12 @@
 
 <br />
 
-<!-- 3. PERFIL CON TU FOTO Y TU HISTORIA -->
-<img align="right" src="./shen.jpg" width="175" alt="Brandon Estiben Ixén"  />
-
+<!-- 3. PERFIL Y HISTORIA -->
 ### ⚙️ De las manos de taller al código limpio
 
 <p align="justify">Hola, soy <strong>Brandon Estiben Ixén</strong>, desarrollador <strong>Full Stack Web Junior</strong> con enfoque en orden, documentación y resolución de problemas reales.</p>
 
 <p align="justify">Vengo de la <strong>mecánica automotriz y de motos, del enderezado y la pintura</strong>, y aplico esa misma disciplina en cada aplicación web que construyo: diagnóstico preciso de fallas antes de tocar el código, arquitectura limpia y un acabado visual impecable.</p>
-
-<br clear="right" />
 
 <!-- SEPARADOR SVG -->
 <div align="center">
