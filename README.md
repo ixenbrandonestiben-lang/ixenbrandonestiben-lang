@@ -168,7 +168,11 @@
         <img src="./assets/proyecto-orbi.svg" width="96%" alt="Orbi: aplicación Electron con tareas y recordatorios flotantes" />
       </a>
     </td>
-    <td align="center" width="50%">&nbsp;</td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-libreria-api.svg" width="96%" alt="Librería Estudio Backend: API REST para e-commerce con inventario transaccional" />
+      </a>
+    </td>
   </tr>
 </table>
 
