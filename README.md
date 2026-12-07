@@ -108,6 +108,12 @@
         <p align="justify">Uso n8n para crear automatizaciones y conectar aplicaciones mediante flujos de trabajo.</p>
       </details>
     </td>
+    <td align="center" width="33%">
+      <details>
+        <summary><img src="https://img.shields.io/badge/Monday.com-6161FF?style=for-the-badge&amp;logo=mondaydotcom&amp;logoColor=white" alt="Monday.com" /></summary>
+        <p align="justify">Uso Monday.com para organizar tareas, dar seguimiento al trabajo del equipo y apoyar la metodología Scrum.</p>
+      </details>
+    </td>
   </tr>
   <tr>
     <td align="center" width="50%">
