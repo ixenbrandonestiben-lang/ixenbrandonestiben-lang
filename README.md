@@ -180,7 +180,11 @@
         <img src="./assets/proyecto-portfolio.svg" width="96%" alt="Portfolio Shen: portafolio web interactivo y modular" />
       </a>
     </td>
-    <td align="center" width="50%">&nbsp;</td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-biblioteca-api.svg" width="96%" alt="Biblioteca Villa API: API REST modular con Express, MySQL y JWT" />
+      </a>
+    </td>
   </tr>
 </table>
 
