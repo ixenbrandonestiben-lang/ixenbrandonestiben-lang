@@ -17,6 +17,7 @@
     <tspan x="24" dy="0">Backend modular para una tienda de útiles escolares.</tspan>
     <tspan x="24" dy="21">Gestiona inventario y checkout transaccional.</tspan>
   </text>
+  <text x="24" y="173" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="11">5 capas • cotizador de listas • reservas atómicas</text>
   <path d="M24 187h472" stroke="#403322"/>
   <text x="24" y="212" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">NODE.JS • EXPRESS • MYSQL • DOCKER</text>
   <text x="496" y="212" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">Ver repositorio →</text>
