@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
-  <title>Orbi: tareas flotantes para escritorio</title>
-  <desc>Aplicación Electron multiplataforma con burbujas flotantes para tareas y frases motivacionales.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img" aria-labelledby="title description">
+  <title id="title">Orbi: tareas flotantes para escritorio</title>
+  <desc id="description">Aplicación Electron multiplataforma con burbujas flotantes para tareas y frases motivacionales.</desc>
   <defs>
     <linearGradient id="orbi-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#132333"/>

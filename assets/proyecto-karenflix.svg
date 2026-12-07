@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
-  <title>KarenFlix: aplicación web para explorar películas</title>
-  <desc>Frontend modular para explorar películas, leer reseñas, guardar favoritos y administrar el catálogo.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img" aria-labelledby="title description">
+  <title id="title">KarenFlix: aplicación web para explorar películas</title>
+  <desc id="description">Frontend modular para explorar películas, leer reseñas, guardar favoritos y administrar el catálogo.</desc>
   <defs>
     <linearGradient id="karenflix-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#351a2c"/>

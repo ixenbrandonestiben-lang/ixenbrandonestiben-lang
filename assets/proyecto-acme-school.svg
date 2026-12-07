@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
-  <title>ACME School: sistema de gestión académica</title>
-  <desc>Aplicación modular de línea de comandos en Node.js y MySQL para administrar procesos escolares.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img" aria-labelledby="title description">
+  <title id="title">ACME School: sistema de gestión académica</title>
+  <desc id="description">Aplicación modular de línea de comandos en Node.js y MySQL para administrar procesos escolares.</desc>
   <defs>
     <linearGradient id="acme-school-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#172b42"/>

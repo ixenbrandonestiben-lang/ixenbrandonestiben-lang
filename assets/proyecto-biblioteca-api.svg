@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img">
-  <title>Biblioteca Villa API: gestión bibliotecaria</title>
-  <desc>API REST modular por capas para administrar operaciones bibliotecarias con Node.js y MySQL.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img" aria-labelledby="title description">
+  <title id="title">Biblioteca Villa API: gestión bibliotecaria</title>
+  <desc id="description">API REST modular por capas para administrar operaciones bibliotecarias con Node.js y MySQL.</desc>
   <defs>
     <linearGradient id="biblioteca-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#12332d"/>
