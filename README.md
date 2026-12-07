@@ -96,6 +96,14 @@
     </td>
   </tr>
   <tr>
+    <td align="center" width="33%">
+      <details>
+        <summary><img src="https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&amp;logo=insomnia&amp;logoColor=white" alt="Insomnia" /></summary>
+        <p align="justify">Uso Insomnia para probar y validar APIs mediante solicitudes HTTP.</p>
+      </details>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-neurona.svg" width="96%" alt="Simulador interactivo de una neurona artificial" />
