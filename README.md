@@ -208,7 +208,7 @@
 <div align="center">
   <img
     height="170"
-    src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&amp;theme=tokyonight&amp;hide_border=true"
+    src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&amp;theme=tokyonight&amp;hide_border=true&amp;timezone=America%2FGuatemala"
     alt="Racha de actividad en GitHub"
   />
 </div>

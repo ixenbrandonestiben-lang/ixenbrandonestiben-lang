@@ -1,7 +1,7 @@
 # .github/workflows/snake.yml
 name: Generate snake
 on:
-  schedule: [{ cron: "0 0 * * *" }]
+  schedule: [{ cron: "0 6 * * *" }]
   workflow_dispatch:
 permissions:
   contents: write
