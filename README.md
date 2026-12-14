@@ -125,58 +125,65 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/ixenbrandonestiben-lang/lab-animaciones" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/proyecto-lab-animaciones.svg" width="96%" alt="Lab Animaciones: videojuego offline de aprendizaje frontend en construcción" />
+      </a>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-backend" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-libreria-api.svg" width="96%" alt="Librería Estudio Backend: API REST para e-commerce con inventario transaccional" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/libreria-estudio-frontend" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-libreria.svg" width="96%" alt="Librería Estudio: tienda en línea con frontend y backend" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/gestion-libros-bliblioteca-backend" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-biblioteca-api.svg" width="96%" alt="Biblioteca Villa API: API REST modular con Express, MySQL y JWT" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/sibila-desk-n8n-rag" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-sibila.svg" width="96%" alt="Sibila Desk: asistente de soporte IT con n8n, Qdrant y Gemini" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/orbi" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-orbi.svg" width="96%" alt="Orbi: aplicación Electron con tareas y recordatorios flotantes" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/karenflix-frontend" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-karenflix.svg" width="96%" alt="KarenFlix: aplicación web para explorar películas, reseñas y favoritos" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/portfolio-shen" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-portfolio.svg" width="96%" alt="Portfolio Shen: portafolio web interactivo y modular" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/acme_school" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-acme-school.svg" width="96%" alt="ACME School: sistema académico modular de línea de comandos con Node.js y MySQL" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/artificial-neuron-simulator" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-neurona.svg" width="96%" alt="Simulador interactivo de una neurona artificial" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ixenbrandonestiben-lang/iron-core" target="_blank" rel="noopener noreferrer">
         <img src="./assets/proyecto-iron-core.svg" width="96%" alt="Iron Core: aplicación de gestión de gimnasio con Node.js y MySQL" />
