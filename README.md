@@ -120,7 +120,7 @@
 <!-- 6. PROYECTOS DESTACADOS -->
 ### 🚀 Proyectos Destacados
 
-<p align="center">Ordenados de mayor a menor completitud según documentación, pruebas, funcionalidad y demos disponibles. La valoración es orientativa y se basa en lo publicado en cada repositorio.</p>
+<p align="center">Ordenados de mayor a menor completitud según documentación, pruebas, funcionalidad y demos disponibles. La valoración es orientativa y se basa en lo publicado en cada repositorio; los proyectos marcados como en construcción siguen creciendo activamente.</p>
 
 <table align="center" width="100%">
   <tr>
