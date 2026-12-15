@@ -36,7 +36,10 @@
 <br />
 
 <!-- 4. METODOLOGÍA DE TALLER EN SVG -->
-### 🔧 Metodología de Taller aplicada al Software
+<div align="center">
+  <img src="./titles/titulo-metodologia.svg" alt="Metodología de Taller aplicada al Software" />
+</div>
+
 
 <div align="center">
   <img src="./assets/metodologia.svg" width="100%" alt="Diagnóstico, Precisión y Acabado" />
@@ -252,7 +255,10 @@
 
 <br />
 
-### 📬 Contacto y Redes
+<div align="center">
+  <img src="./titles/titulo-contacto.svg" alt="Contacto y Redes" />
+</div>
+
 
 <div align="center">
   <a href="https://github.com/ixenbrandonestiben-lang" target="_blank" rel="noopener noreferrer">
