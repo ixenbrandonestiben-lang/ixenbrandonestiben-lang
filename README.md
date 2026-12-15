@@ -245,7 +245,7 @@
     <img src="./titles/btn-github.svg" alt="GitHub Estiben-Ixen" />
   </a>
   &nbsp;
-  <a href="TU_URL_DE_LINKEDIN" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/brandon-estiben-ix%C3%A9n-86ba2b388/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BDRpg%2FwtkQ0W4lCmdaajjeg%3D%3D" target="_blank" rel="noopener noreferrer">
     <img src="./titles/btn-linkedin.svg" alt="LinkedIn Brandon Estiben Ixén" />
   </a>
   <br /><br />
