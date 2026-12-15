@@ -253,7 +253,7 @@
     <img src="./titles/btn-correo.svg" alt="Enviar Correo" />
   </a>
   &nbsp;
-  <a href="TU_URL_DE_PORTAFOLIO" target="_blank" rel="noopener noreferrer">
+  <a href="https://ixenbrandonestiben-lang.github.io/portfolio-shen/" target="_blank" rel="noopener noreferrer">
     <img src="./titles/btn-portafolio.svg" alt="Visitar Portafolio" />
   </a>
 </div>
