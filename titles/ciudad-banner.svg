@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150">
+  <style>
+    @keyframes pulsoBorde {
+      0%, 100% { stroke: #38BDF8; stroke-opacity: 0.7; }
+      50% { stroke: #7DD3FC; stroke-opacity: 1; }
+    }
+    @keyframes parpadeo {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .marco { animation: pulsoBorde 3s ease-in-out infinite; }
+    .luz1 { animation: parpadeo 2.8s ease-in-out infinite; }
+    .luz2 { animation: parpadeo 4.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Fondo y borde principal -->
+  <rect class="marco" x="2" y="2" width="756" height="146" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Silueta de edificios (lado izquierdo y derecho) -->
+  <rect x="28" y="65" width="38" height="82" fill="#1E293B" rx="2"/>
+  <rect class="luz1" x="35" y="75" width="8" height="8" fill="#38BDF8"/>
+  <rect class="luz2" x="50" y="90" width="8" height="8" fill="#22C55E"/>
+  <rect class="luz1" x="35" y="108" width="8" height="8" fill="#38BDF8"/>
+
+  <rect x="74" y="42" width="44" height="105" fill="#162032" rx="2"/>
+  <rect class="luz2" x="82" y="54" width="9" height="9" fill="#38BDF8"/>
+  <rect class="luz1" x="100" y="54" width="9" height="9" fill="#7DD3FC"/>
+  <rect class="luz1" x="82" y="74" width="9" height="9" fill="#22C55E"/>
+  <rect class="luz2" x="100" y="94" width="9" height="9" fill="#38BDF8"/>
+
+  <rect x="642" y="48" width="44" height="99" fill="#162032" rx="2"/>
+  <rect class="luz1" x="650" y="60" width="9" height="9" fill="#38BDF8"/>
+  <rect class="luz2" x="668" y="60" width="9" height="9" fill="#22C55E"/>
+  <rect class="luz2" x="650" y="82" width="9" height="9" fill="#7DD3FC"/>
+  <rect class="luz1" x="668" y="102" width="9" height="9" fill="#38BDF8"/>
+
+  <rect x="694" y="70" width="38" height="77" fill="#1E293B" rx="2"/>
+  <rect class="luz2" x="702" y="82" width="8" height="8" fill="#22C55E"/>
+  <rect class="luz1" x="716" y="98" width="8" height="8" fill="#38BDF8"/>
+
+  <!-- Línea de horizonte -->
+  <line x1="18" y1="147" x2="742" y2="147" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <!-- Textos centrales -->
+  <text x="50%" y="54" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold">
+    &#127961;&#65039; Mi Ciudad de Contribuciones en 3D
+  </text>
+  <text x="50%" y="84" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+    Cada commit construye un edificio en mi horizonte de desarrollo.
+  </text>
+  <text x="50%" y="110" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="bold">
+    Explora la simulación interactiva o visita mi edificio en Git City:
+  </text>
+</svg>
