@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="36" viewBox="0 0 600 36">
+  <style>
+    @keyframes flujoColor {
+      0%, 100% { fill: #94A3B8; }
+      50% { fill: #7DD3FC; }
+    }
+    .parrafo {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14.5px;
+      animation: flujoColor 6s ease-in-out infinite;
+    }
+  </style>
+  <text class="parrafo" x="50%" y="50%" dominant-baseline="central" text-anchor="middle">
+    Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:
+  </text>
+</svg>
