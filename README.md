@@ -19,7 +19,9 @@
 <br />
 
 <!-- 3. PERFIL Y HISTORIA -->
-### ⚙️ De las manos de taller al código limpio
+<div align="center">
+  <img src="./titles/mano-taller-codigo.svg" alt="De las manos de taller al código limpio" />
+</div>
 
 <p align="justify">Hola, soy <strong>Brandon Estiben Ixén</strong>, desarrollador <strong>Full Stack Web Junior</strong> con enfoque en orden, documentación y resolución de problemas reales.</p>
 
