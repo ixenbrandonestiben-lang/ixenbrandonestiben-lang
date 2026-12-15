@@ -241,24 +241,20 @@
 ### 📬 Contacto y Redes
 
 <div align="center">
-  <a href="https://github.com/ixenbrandonestiben-lang" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Estiben--Ixen-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Perfil de GitHub" />
+  <a href="TU_URL_DE_GITHUB" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-github.svg" alt="GitHub Estiben-Ixen" />
   </a>
-  <a href="https://www.linkedin.com/in/brandon-estiben-ix%C3%A9n-86ba2b388/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Brandon%20Estiben%20Ixen-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Perfil de LinkedIn" />
+  &nbsp;
+  <a href="TU_URL_DE_LINKEDIN" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-linkedin.svg" alt="LinkedIn Brandon Estiben Ixén" />
   </a>
-  <a href="mailto:ixenbrandonestiben@gmail.com">
-    <img src="https://img.shields.io/badge/Correo-Enviar%20correo-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar correo electrónico" />
+  <br /><br />
+  <a href="mailto:TU_CORREO" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-correo.svg" alt="Enviar Correo" />
   </a>
-</div>
-
-<br />
-
-<div align="center" width="20px" > 🌐 Portafolio </div>
-
-<div align="center">
-  <a href="https://ixenbrandonestiben-lang.github.io/portfolio-shen/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Visitar-mi%20portafolio-22c55e?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visitar mi portafolio" />
+  &nbsp;
+  <a href="TU_URL_DE_PORTAFOLIO" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-portafolio.svg" alt="Visitar Portafolio" />
   </a>
 </div>
 
