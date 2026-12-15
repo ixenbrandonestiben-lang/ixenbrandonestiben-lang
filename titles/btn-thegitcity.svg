@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265" height="46" viewBox="0 0 265 46">
+  <style>
+    @keyframes pulsoVerde {
+      0%, 100% { stroke: #22C55E; stroke-opacity: 0.75; }
+      50% { stroke: #4ADE80; stroke-opacity: 1; }
+    }
+    .btn { animation: pulsoVerde 3s ease-in-out infinite; }
+  </style>
+  <rect class="btn" x="1.5" y="1.5" width="262" height="43" rx="9" fill="#0D1117" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="bold">
+    &#127970; VER EDIFICIO EN GIT CITY
+  </text>
+</svg>
