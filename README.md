@@ -248,7 +248,7 @@
 
 <br />
 
-### 🌐 Portafolio
+<div align="center" width="20px" > 🌐 Portafolio </div>
 
 <div align="center">
   <a href="https://ixenbrandonestiben-lang.github.io/portfolio-shen/" target="_blank" rel="noopener noreferrer">
