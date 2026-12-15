@@ -23,9 +23,10 @@
   <img src="./titles/mano-taller-codigo.svg" alt="De las manos de taller al código limpio" />
 </div>
 
-<p align="justify">Hola, soy <strong>Brandon Estiben Ixén</strong>, desarrollador <strong>Full Stack Web Junior</strong> con enfoque en orden, documentación y resolución de problemas reales.</p>
+<div align="center">
+  <img src="./titles/perfil-texto.svg" alt="Presentación de Brandon Estiben Ixén" />
+</div>
 
-<p align="justify">Vengo de la <strong>mecánica automotriz y de motos, del enderezado y la pintura</strong>, y aplico esa misma disciplina en cada aplicación web que construyo: diagnóstico preciso de fallas antes de tocar el código, arquitectura limpia y un acabado visual impecable.</p>
 
 <!-- SEPARADOR SVG -->
 <div align="center">
