@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="90" viewBox="0 0 760 90">
+  <style>
+    @keyframes flujoColor {
+      0%, 100% { fill: #94A3B8; }
+      50% { fill: #7DD3FC; }
+    }
+    @keyframes brilloDestacado {
+      0%, 100% { fill: #38BDF8; }
+      50% { fill: #F8FAFC; }
+    }
+    .parrafo {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14.5px;
+      animation: flujoColor 6s ease-in-out infinite;
+    }
+    .destacado {
+      font-weight: bold;
+      animation: brilloDestacado 4s ease-in-out infinite;
+    }
+  </style>
+
+  <text class="parrafo" x="50%" y="24" text-anchor="middle">
+    Ordenados de mayor a menor completitud según <tspan class="destacado">documentación, pruebas, funcionalidad y demos</tspan>
+  </text>
+  <text class="parrafo" x="50%" y="46" text-anchor="middle">
+    disponibles. La valoración es orientativa y se basa en lo publicado en cada repositorio;
+  </text>
+  <text class="parrafo" x="50%" y="68" text-anchor="middle">
+    los proyectos marcados <tspan class="destacado">en construcción</tspan> siguen creciendo activamente.
+  </text>
+</svg>
