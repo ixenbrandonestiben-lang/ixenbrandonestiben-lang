@@ -249,7 +249,7 @@
     <img src="./titles/btn-linkedin.svg" alt="LinkedIn Brandon Estiben Ixén" />
   </a>
   <br /><br />
-  <a href="mailto:TU_CORREO" target="_blank" rel="noopener noreferrer">
+  <a href="mailto:ixenbrandonestiben@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="./titles/btn-correo.svg" alt="Enviar Correo" />
   </a>
   &nbsp;
