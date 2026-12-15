@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="54" viewBox="0 0 420 54">
+  <style>
+    @keyframes pulso {
+      0%, 100% { stroke: #38BDF8; stroke-opacity: 0.7; }
+      50% { stroke: #7DD3FC; stroke-opacity: 1; }
+    }
+    .card { animation: pulso 3s ease-in-out infinite; }
+  </style>
+  <rect class="card" x="1.5" y="1.5" width="417" height="51" rx="10" fill="#0D1117" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="bold">
+    &#128736;&#65039; Stack y Herramientas
+  </text>
+</svg>
