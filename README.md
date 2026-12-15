@@ -228,21 +228,15 @@
 <br />
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <sub><b>🏙️ Mi Ciudad de Contribuciones (Haz clic para conducir en 3D)</b></sub>
-        <br /><br />
-        <a href="https://gitcity.natrajx.in/ixenbrandonestiben-lang/simulation" target="_blank" rel="noopener noreferrer">
-          <img
-            src="https://gitcity.natrajx.in/ixenbrandonestiben-lang/isometric"
-            alt="Ciudad de contribuciones en GitHub"
-            width="100%"
-          />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <img src="./titles/ciudad-banner.svg" alt="Mi Ciudad de Contribuciones en 3D" />
+  <br /><br />
+  <a href="https://gitcity.natrajx.in/ixenbrandonestiben-lang/simulation" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-gitcity-sim.svg" alt="Conducir en mi ciudad 3D" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://gitcity.natrajx.in/ixenbrandonestiben-lang/isometric" target="_blank" rel="noopener noreferrer">
+    <img src="./titles/btn-thegitcity.svg" alt="Ver edificio en Git City" />
+  </a>
 </div>
 
 
