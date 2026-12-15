@@ -45,9 +45,12 @@
 <br />
 
 <!-- 5. STACK TECNOLÓGICO -->
-### 🛠️ Stack y Herramientas
+<div align="center">
+  <img src="./titles/titulo-stack.svg" alt="Stack y Herramientas" />
+  <br />
+  <img src="./titles/stack-intro.svg" alt="Instrucción de herramientas" />
+</div>
 
-<p align="justify">Haz clic en una tarjeta para desplegar cómo utilizo cada herramienta:</p>
 
 <table align="center">
   <tr>
@@ -121,7 +124,9 @@
 </table>
 
 <!-- 6. PROYECTOS DESTACADOS -->
-### 🚀 Proyectos Destacados
+<div align="center">
+  <img src="./titles/titulo-proyectos.svg" alt="Proyectos Destacados" />
+</div>
 
 <div align="center">
   <img src="./titles/proyectos-intro.svg" alt="Criterio de orden de los proyectos destacados" />
