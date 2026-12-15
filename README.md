@@ -215,12 +215,10 @@
 
 <br />
 
-
 <div align="center">
   <img
     height="175"
-    src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&amp;&background=0D1117&border=38BDF8&border_radius=12&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&timezone=America%2FGuatemala
-&amp;timezone=America%2FGuatemala"
+    src="https://streak-stats.demolab.com/?user=ixenbrandonestiben-lang&amp;&background=0D1117&border=38BDF8&border_radius=12&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&timezone=America%2FGuatemala"
     alt="Racha de actividad en GitHub"
   />
 </div>
